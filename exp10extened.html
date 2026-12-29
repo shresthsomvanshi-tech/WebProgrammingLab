@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase Hamburger Navbar</title>
+  <style>
+    body {
+      margin: 0;
+    }
+    h2, p {
+      margin: 0;
+    }
+    a {
+      color: white;
+      text-decoration: none;
+    }
+    .logo {
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .actions {
+      display: flex;
+      gap: 20px;
+      font-weight: bold;
+    }
+    .navbar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      background: #222;
+      min-height: 60px;
+    }
+    .logo {
+      margin-left: 16px;
+    }
+    .actions {
+      margin-right: 16px;
+    }
+    .menu {
+      display: flex;
+      gap: 32px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    /* Hide checkbox and menu icon on big screen */
+    #toggle, .icon {
+      display: none;
+    }
+    @media (max-width: 768px) {
+      /* Show menu icon */
+      .icon {
+        display: block;
+        color: white;
+        font-size: 32px;
+        cursor: pointer;
+      }
+      /* Hide menu and keep it below the bar */
+      .menu {
+        display: none;
+        order: 1;
+        width: 100%;
+        flex-direction: column;
+        align-items: center;
+        gap: 19px;
+        background: #333;
+        padding: 16px 0;
+      }
+      /* Show menu when icon is clicked */
+      #toggle:checked ~ .menu {
+        display: flex;
+      }
+    }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background: #222;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">ShopEase</div>
+
+    <input type="checkbox" id="toggle">
+    <label for="toggle" class="icon">&#9776;</label>
+
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+
+    <div class="actions">
+      <a href="#">Cart 🛒</a>
+      <a href="#">Login</a>
+    </div>
+  </div>
+
+  <h2>Welcome to ShopEase!</h2>
+  <p>Your one-stop destination for all shopping needs.</p>
+
+  <footer>
+    Submitted by: Shresth Singh Somvanshi<br>
+    Course: B.Tech CSE (AI/ML) | Section: AI/ML-5<br>
+    Admission No: 2026b15310271
+  </footer>
+</body>
+</html>
