@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopEase Navbar</title>
+  <style>
+    body {
+      margin: 0;
+    }
+    h2, p {
+      margin: 0;
+    }
+    a {
+      color: white;
+      text-decoration: none;
+    }
+    .logo {
+      color: white;
+      font-size: 22px;
+      font-weight: bold;
+    }
+    .actions {
+      display: flex;
+      gap: 20px;
+      font-weight: bold;
+    }
+    /* Mobile: items one below another */
+    .navbar {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+      background: #222;
+      padding: 16px;
+    }
+    .menu {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+    /* Big screen: items in one line */
+    @media (min-width: 769px) {
+      .navbar {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+      .menu {
+        flex-direction: row;
+        gap: 32px;
+      }
+    }
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+      background: #222;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">ShopEase</div>
+    <ul class="menu">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Products</a></li>
+      <li><a href="#">Categories</a></li>
+      <li><a href="#">Deals</a></li>
+      <li><a href="#">Contact</a></li>
+    </ul>
+    <div class="actions">
+      <a href="#">Cart 🛒</a>
+      <a href="#">Login</a>
+    </div>
+  </div>
+
+  <h2>Welcome to ShopEase!</h2>
+  <p>Your one-stop destination for all shopping needs.</p>
+
+  <footer>
+    Submitted by: Shresth Singh Somvanshi<br>
+    Course: B.Tech CSE (AI/ML) | Section: AI/ML-5<br>
+    Admission No: 2026b15310271
+  </footer>
+</body>
+</html>
